@@ -18,6 +18,7 @@ Academic project on **containing a phishing campaign**. It has two parts:
   - **64 contradictory profiles** (same features, different labels, 357 rows) → removed.
 
 Source: [UCI Machine Learning Repository – Phishing Websites](https://archive.ics.uci.edu/dataset/327/phishing+websites)
+> The dataset is not included in this repository. Download `Training Dataset.arff` from the UCI link above and place it in a folder named `data/`.
 
 ## ⚙️ Method
 
@@ -115,7 +116,7 @@ jupyter notebook Projet_PIA_phishing.ipynb
 
 Tested with **Python 3.13**. Library versions are pinned in `requirements.txt` (`torch` is left unpinned because the right build depends on your machine).
 
-The notebook uses only relative paths: it reads the dataset from `data/Training Dataset.arff` and writes its outputs (splits, evaluation table, library versions) to `sorties/`. The random seed is fixed to 42 and the split identifiers are saved in `sorties/partitions.csv`, so results can be reproduced.
+Before running the notebook, download the dataset (see above) and place it at `data/Training Dataset.arff`. The notebook uses only relative paths and writes its outputs (splits, evaluation table, library versions) to `sorties/`. The random seed is fixed to 42, so results can be reproduced.
 
 ## 📁 Repository Structure
 
